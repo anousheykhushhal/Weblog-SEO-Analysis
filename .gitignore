@@ -221,3 +221,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# environment
+.venv/
+# big data - never commit
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+*.log
+*.gz
+*.parquet
+# notebooks / OS
+.ipynb_checkpoints/
+.DS_Store
