@@ -131,12 +131,13 @@ if page == "Overview":
     c4.metric("Avg Unique IPs / Day", f"{view_daily['unique_ips'].mean():,.0f}")
 
     # Secondary session KPIs row
-    sk = session_kpis.iloc[0]
+    # session_kpis.csv is stored as two columns: metric, value
+    sk = dict(zip(session_kpis["metric"], session_kpis["value"]))
     s1, s2, s3, s4 = st.columns(4)
-    s1.metric("Total Sessions", f"{int(sk['total_sessions']):,}")
-    s2.metric("Avg Pages / Session", f"{sk['avg_pages_per_session']:.2f}")
-    s3.metric("Avg Session Duration", f"{sk['avg_session_duration_sec']:.0f}s")
-    s4.metric("Human Bounce Rate", f"{sk['human_bounce_rate']:.1%}")
+    s1.metric("Total Sessions", f"{int(sk['sessions']):,}")
+    s2.metric("Median Pages / Session", f"{sk['median_pages_per_session']:.0f}")
+    s3.metric("Median Session Duration", f"{sk['median_duration_min']:.1f} min")
+    s4.metric("Bounce Rate", f"{sk['bounce_rate_pct']:.1f}%")
 
     y_cols = (
         ["human_requests", "bot_requests"]
@@ -185,7 +186,8 @@ elif page == "Site health":
     st.title("Site Health: HTTP Status Codes, Broken Links & Heavy Pages")
 
     filt_status = status_df.copy()
-    if traffic_filter != "All":
+    # status_summary.csv has no human/bot split, so the segment filter only applies when that column exists
+    if traffic_filter != "All" and "traffic_type" in filt_status.columns:
         filt_status = filt_status[filt_status["traffic_type"] == traffic_filter]
     if status_filter != "All":
         filt_status = filt_status[filt_status["status_class"] == status_filter]
@@ -243,7 +245,14 @@ elif page == "Site health":
 elif page == "Bots & crawlers":
     st.title("Bots, Search Crawlers & Disguised Scrapers")
 
-    total_bot_hits = int(bots["requests"].sum())
+    bots = bots.copy()
+    # share of a crawler's requests that went to query-string URLs, static files or 404s
+    # (the three groups can overlap a little, so this is an approximate upper figure)
+    bots["pct_query_or_static"] = (
+        bots["pct_with_query"] + bots["pct_static"] + bots["pct_404"]
+    ).clip(upper=100) / 100
+    bots["pct_404"] = bots["pct_404"] / 100
+    total_bot_hits = int(bots.loc[bots["bot_name"] != "Human", "requests"].sum())
     googlebot_row = bots[bots["bot_name"] == "Googlebot"].iloc[0]
     disguised_hits = int(disguised_bots["n_requests"].sum())
 
@@ -259,7 +268,7 @@ elif page == "Bots & crawlers":
     col1, col2 = st.columns(2)
     with col1:
         fig_bots = px.bar(
-            bots.sort_values("requests", ascending=True),
+            bots[bots["bot_name"] != "Human"].sort_values("requests", ascending=True),
             x="requests",
             y="bot_name",
             orientation="h",
@@ -272,7 +281,7 @@ elif page == "Bots & crawlers":
 
     with col2:
         fig_waste = px.bar(
-            bots,
+            bots[bots["bot_name"] != "Human"],
             x="bot_name",
             y=["pct_query_or_static", "pct_404"],
             barmode="group",
@@ -300,30 +309,30 @@ elif page == "Bots & crawlers":
 elif page == "Traffic & audience":
     st.title("Traffic Patterns, Acquisition Referrers & Search Landing Pages")
 
-    heat_col = (
-        "total_requests"
-        if traffic_filter == "All"
-        else ("human_requests" if traffic_filter == "Human" else "bot_requests")
-    )
-    day_order = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+    # hourly_heatmap.csv has one row per date and hour (all traffic together)
+    heat = heatmap_df.copy()
+    heat["day"] = pd.to_datetime(heat["date"]).dt.strftime("%a %d %b")
     piv = (
-        heatmap_df.pivot(index="day_of_week", columns="hour", values=heat_col)
-        .reindex(day_order)
+        heat.pivot_table(index="day", columns="hour", values="requests", aggfunc="sum")
+        .reindex(
+            heat.sort_values("date")["day"].drop_duplicates().tolist()
+        )
+        .fillna(0)
     )
 
     fig_heat = px.imshow(
         piv,
         aspect="auto",
         color_continuous_scale="Blues",
-        title=f"Hourly Traffic Heatmap by Day of Week ({traffic_filter})",
-        labels={"x": "Hour of Day (0–23)", "y": "Day of Week", "color": "Requests"},
+        title="Hourly Traffic Heatmap by Day (all traffic)",
+        labels={"x": "Hour of Day (0–23)", "y": "Day", "color": "Requests"},
     )
     st.plotly_chart(fig_heat, width="stretch")
 
     c1, c2 = st.columns(2)
     with c1:
         ref_view = referrers.copy()
-        if traffic_filter != "All":
+        if traffic_filter != "All" and "traffic_type" in ref_view.columns:
             ref_view = ref_view[ref_view["traffic_type"] == traffic_filter]
         fig_ref = px.bar(
             ref_view,
@@ -351,9 +360,9 @@ elif page == "Traffic & audience":
 elif page == "Navigation":
     st.title("Visitor Journey, Entry/Exit Funnels & Navigation Transitions")
 
-    nodes = sorted(
-        list(set(transitions["source_page"]).union(set(transitions["target_page"])))
-    )
+    # top_transitions.csv columns: from_page, to_page, count (drop pages that link to themselves)
+    trans = transitions[transitions["from_page"] != transitions["to_page"]].copy()
+    nodes = sorted(set(trans["from_page"]).union(set(trans["to_page"])))
     node_idx = {name: i for i, name in enumerate(nodes)}
 
     fig_sankey = go.Figure(
@@ -366,9 +375,9 @@ elif page == "Navigation":
                     label=nodes,
                 ),
                 link=dict(
-                    source=[node_idx[s] for s in transitions["source_page"]],
-                    target=[node_idx[t] for t in transitions["target_page"]],
-                    value=transitions["transitions"].tolist(),
+                    source=[node_idx[s] for s in trans["from_page"]],
+                    target=[node_idx[t] for t in trans["to_page"]],
+                    value=trans["count"].tolist(),
                 ),
             )
         ]
@@ -457,7 +466,7 @@ elif page == "ML insights":
             y="pca_2",
             color="cluster_name",
             size="hits",
-            hover_name="path_template",
+            hover_name="path_decoded",
             hover_data=["hits", "bot_share", "error_rate", "search_share", "avg_bytes"],
             title="URL Templates Clustered by Traffic, Bot Share, Errors & Page Weight",
             labels={"pca_1": "Principal Component 1", "pca_2": "Principal Component 2", "cluster_name": "Cluster"},
