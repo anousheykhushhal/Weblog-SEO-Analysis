@@ -1,0 +1,31 @@
+path_decoded,hits,unique_ips,bot_share,top_referrer,top_referrer_type,section,is_scan
+/files/logstash/logstash-1.3.2-monolithic.jar,61,2,0.0,direct,direct,/files,False
+/presentations/logstash-puppetconf-2012/images/office-space-printer-beat-down-gif.gif,32,27,0.062,semicomplete.com,internal,/presentations,False
+/wp-login.php,12,12,0.0,direct,direct,/wp-login.php,True
+/blog/wp-admin/,6,6,0.0,direct,direct,/blog,True
+/wp-admin/,6,6,0.0,direct,direct,/wp-admin,True
+/wp/wp-admin/,6,6,0.0,direct,direct,/wp,True
+/wordpress/wp-admin/,5,5,0.0,direct,direct,/wordpress,True
+/image/logstash.png,4,1,0.0,semicomplete.com,internal,/image,False
+/admin.php,4,4,0.0,direct,direct,/admin.php,True
+/administrator/,4,4,0.0,direct,direct,/administrator,True
+/browserconfig.xml,3,3,0.0,direct,direct,/browserconfig.xml,False
+/blog/geekery/pyblosxom-mdate-vim-hack.html/trackback/,3,1,0.0,www.semicomplete.com,internal,/blog,False
+/apple-touch-icon.png,3,3,0.0,direct,direct,/apple-touch-icon.png,False
+/apple-touch-icon-precomposed.png,2,2,0.0,direct,direct,/apple-touch-icon-precomposed.png,False
+"/scripts//""file://$file/""",2,1,1.0,direct,direct,/scripts,False
+"/scripts//""${WEBLOC}/view.php/",2,1,1.0,direct,direct,/scripts,True
+"/scripts//""${WEBLOC}/view.php",2,1,1.0,direct,direct,/scripts,True
+/projects/xdotool/xdotool,2,2,0.0,antonio-zabila.blogspot.com.es,other,/projects,False
+/geekery/find-that-lost-screen-session.html,2,2,0.5,direct,direct,/geekery,False
+"/misc/nmh//""file://$file/""",2,1,1.0,direct,direct,/misc,False
+/administrator/index.php,2,2,0.0,direct,direct,/administrator,True
+/presentations/logstash-puppetconf-2013/css/font/fontawesome-webfont.woff,2,1,0.0,semicomplete.com,internal,/presentations,False
+/presentations/logstash-puppetconf-2013/css/font/fontawesome-webfont.ttf,2,1,0.0,semicomplete.com,internal,/presentations,False
+/presentations/logstash-puppetconf-2013/css/font/fontawesome-webfont.svg,2,1,0.0,semicomplete.com,internal,/presentations,False
+/geekery/find-that-lost-screen-session-2.html,1,1,1.0,www.semicomplete.com,internal,/geekery,False
+"/presentations/logstash-puppetconf-2012/lib/font/league_gothic-webfont.ttf) format(""truetype""",1,1,0.0,semicomplete.com,internal,/presentations,False
+/node/add/blog,1,1,0.0,direct,direct,/node,False
+/apple-touch-icon-120x120.png,1,1,0.0,direct,direct,/apple-touch-icon-120x120.png,False
+/projects/securitrack/config.xml,1,1,1.0,direct,direct,/projects,False
+/presentations/vim/	4,1,1,0.0,semicomplete.com,internal,/presentations,False

@@ -1,0 +1,113 @@
+path_decoded,cluster,cluster_name,hits,unique_ips,error_rate,redirect_rate,bot_share,search_share,avg_bytes,pca_1,pca_2
+/articles/dynamic-dns-with-dhcp/,3,High-Value Organic Articles,135,118,0.0,0.0,0.044444444444444446,0.5925925925925926,18829.451851851853,4.2751,-0.6282
+/blog/tags/puppet,3,High-Value Organic Articles,475,13,0.0,0.0,0.004210526315789474,0.0,14887.589473684211,2.5427,-0.8745
+/,3,High-Value Organic Articles,575,215,0.0,0.0,0.23304347826086957,0.008695652173913044,33353.325217391306,4.2527,-1.0435
+/projects/xdotool/,3,High-Value Organic Articles,224,187,0.004464285714285714,0.0,0.017857142857142856,0.4017857142857143,12075.294642857143,4.4775,-1.17
+/blog/tags/release,2,Heavy Download / Media Pages (2),5,4,0.0,0.0,1.0,0.0,38204.4,-1.653,2.2226
+/blog/tags/web,1,Heavy Download / Media Pages,9,9,0.0,0.0,0.1111111111111111,0.0,40804.22222222222,0.1162,0.4489
+/blog/tags/firefox,1,Heavy Download / Media Pages,60,6,0.0,0.0,0.5166666666666667,0.0,16138.75,0.3424,0.6146
+/blog/geekery/installing-windows-8-consumer-preview.html,3,High-Value Organic Articles,39,31,0.0,0.0,0.02564102564102564,0.0,8948.0,1.5688,-0.7011
+/blog/geekery/xvfb-firefox.html,3,High-Value Organic Articles,37,34,0.0,0.0,0.13513513513513514,0.1891891891891892,10975.0,1.8456,-0.3337
+/presentations/puppet-at-loggly/puppet-at-loggly.pdf.html,3,High-Value Organic Articles,37,35,0.0,0.02702702702702703,0.02702702702702703,0.24324324324324326,24078.162162162163,2.1588,-0.2994
+/test.xml,1,Heavy Download / Media Pages,9,1,0.0,0.0,0.0,0.0,1370.0,-1.196,-0.2213
+/blog/geekery/ssl-latency.html,3,High-Value Organic Articles,77,50,0.0,0.0,0.025974025974025976,0.42857142857142855,17147.0,3.121,-0.4654
+/robots.txt,3,High-Value Organic Articles,180,121,0.0,0.0,0.5333333333333333,0.0,0.0,1.603,-2.9755
+/projects/fex/,1,Heavy Download / Media Pages,11,9,0.0,0.0,0.36363636363636365,0.0,13047.272727272728,-0.2086,0.5297
+/projects/xdotool/xdotool.xhtml,3,High-Value Organic Articles,154,136,0.0,0.03896103896103896,0.045454545454545456,0.538961038961039,47834.181818181816,4.4169,-0.52
+/blog/geekery/puppet-facts-into-mcollective.html,2,Heavy Download / Media Pages (2),5,4,0.0,0.0,0.8,0.0,9872.0,-1.5859,1.5185
+/blog/geekery/disabling-battery-in-ubuntu-vms.html,3,High-Value Organic Articles,60,13,0.0,0.0,0.03333333333333333,0.1,9316.0,1.4623,-0.4635
+/blog/geekery/solving-good-or-bad-problems.html,1,Heavy Download / Media Pages,51,5,0.0,0.0,0.0392156862745098,0.0,10756.0,0.6541,-0.2274
+/blog/geekery/ec2-reserved-vs-ondemand.html,4,High-Value Organic Articles (2),5,4,0.0,0.0,0.4,0.4,11834.0,-0.3618,1.191
+/blog/tags/grok,4,High-Value Organic Articles (2),7,5,0.0,0.0,0.2857142857142857,0.42857142857142855,31192.85714285714,0.2214,1.1744
+/files/logstash/,1,Heavy Download / Media Pages,23,17,0.0,0.0,0.17391304347826086,0.21739130434782608,12737.217391304348,1.1826,0.0661
+/blog,1,Heavy Download / Media Pages,25,13,0.0,0.0,0.48,0.0,36017.96,0.4375,0.7541
+/articles/ssh-security/,3,High-Value Organic Articles,55,50,0.0,0.0,0.10909090909090909,0.2727272727272727,16543.0,2.5427,-0.3844
+/blog/tags/X11,1,Heavy Download / Media Pages,16,12,0.0,0.0,0.4375,0.125,32742.0,0.416,0.8555
+/projects/xdotool,0,Redirect-Heavy Legacy URLs,21,21,0.0,1.0,0.047619047619047616,0.0,337.85714285714283,-0.3435,-2.3914
+/blog/tags/C,2,Heavy Download / Media Pages (2),10,6,0.0,0.0,1.0,0.0,33655.0,-1.1062,1.9749
+/files/logstash/logstash-1.3.2-monolithic.jar,5,Error-Prone / Broken URLs,61,2,1.0,0.0,0.0,0.0,324.0,-0.4894,-3.0318
+/presentations/logstash-1/,1,Heavy Download / Media Pages,25,12,0.0,0.08,0.08,0.12,49008.4,1.0382,0.1868
+/blog/geekery/xdotool-2.20110530.html,1,Heavy Download / Media Pages,9,3,0.0,0.0,0.2222222222222222,0.0,11936.0,-0.747,0.552
+/blog/geekery/puppet-manage-homedirectory-contents.html,4,High-Value Organic Articles (2),5,5,0.0,0.0,0.2,0.6,10001.0,0.3356,0.9076
+/blog/geekery/xsendevent-xdotool-and-ld_preload.html,1,Heavy Download / Media Pages,6,6,0.0,0.0,0.16666666666666666,0.16666666666666666,10049.0,-0.241,0.4562
+/blog/geekery/headless-wrapper-for-ephemeral-xservers.html,1,Heavy Download / Media Pages,17,11,0.0,0.0,0.0,0.058823529411764705,11902.0,0.6573,-0.1963
+/resume.xml,1,Heavy Download / Media Pages,19,15,0.0,0.2631578947368421,0.3684210526315789,0.05263157894736842,18867.57894736842,0.2816,0.1669
+/presentations/logstash-puppetconf-2012/,3,High-Value Organic Articles,51,48,0.0,0.0392156862745098,0.058823529411764705,0.0,35807.470588235294,2.0853,-0.4796
+/files/xdotool/docs,0,Redirect-Heavy Legacy URLs,11,10,0.0,1.0,0.0,0.0,340.27272727272725,-1.0781,-2.1597
+/files/xdotool/docs/,1,Heavy Download / Media Pages,14,10,0.0,0.0,0.0,0.0,1328.0,0.1233,-0.7737
+/presentations/logstash-metrics-sf-2012.10/,1,Heavy Download / Media Pages,26,16,0.0,0.038461538461538464,0.038461538461538464,0.11538461538461539,18008.653846153848,1.1876,-0.1941
+/blog/geekery/tf2-wine-linux-performance-tuning.html,1,Heavy Download / Media Pages,8,2,0.0,0.0,0.125,0.0,10021.0,-0.9004,0.4398
+/blog/geekery/CEE-logging-for-profit.html,1,Heavy Download / Media Pages,12,6,0.0,0.0,0.08333333333333333,0.0,13358.0,-0.0649,0.1434
+/blog/growing-logstash-value.html,1,Heavy Download / Media Pages,10,4,0.0,0.0,0.3,0.0,11113.0,-0.648,0.5843
+/blog/geekery/year-in-review-2011.html,1,Heavy Download / Media Pages,7,3,0.0,0.0,0.2857142857142857,0.0,11118.0,-0.9565,0.685
+/blog/geekery/insist-on-better-asserts.html,1,Heavy Download / Media Pages,10,4,0.0,0.0,0.1,0.0,9514.0,-0.4361,0.2046
+/blog/geekery/logstash-1.0.0-release.html,1,Heavy Download / Media Pages,7,2,0.0,0.0,0.14285714285714285,0.0,8764.0,-1.0046,0.4574
+/images/logstash_OSCON.pdf,4,High-Value Organic Articles (2),45,12,0.0,0.044444444444444446,0.022222222222222223,0.8,524009.3333333333,3.0093,1.1615
+/files/lumberjack/lumberjack-0.3.0.exe,2,Heavy Download / Media Pages (2),13,4,0.0,0.0,1.0,0.0,4378624.0,-0.595,3.336
+/wp-login.php,5,Error-Prone / Broken URLs,12,12,1.0,0.0,0.0,0.0,294.0,-0.4562,-3.1408
+/about/,1,Heavy Download / Media Pages,14,13,0.0,0.0,0.14285714285714285,0.0,11474.0,0.3735,-0.014
+/articles,0,Redirect-Heavy Legacy URLs,10,10,0.0,1.0,0.1,0.0,328.6,-1.2474,-1.9828
+/articles/arp-security/,1,Heavy Download / Media Pages,16,14,0.0,0.0,0.25,0.125,19735.0,0.6627,0.3631
+/articles/openldap-with-saslauthd/,1,Heavy Download / Media Pages,18,16,0.0,0.0,0.2222222222222222,0.1111111111111111,12700.0,0.7595,0.1301
+/articles/ppp-over-ssh/,3,High-Value Organic Articles,30,28,0.0,0.0,0.16666666666666666,0.23333333333333334,18586.0,1.7178,-0.0128
+/articles/week-of-unix-tools/,1,Heavy Download / Media Pages,11,11,0.0,0.0,0.09090909090909091,0.0,9313.0,0.1819,-0.0715
+/articles/efficiency/,1,Heavy Download / Media Pages,10,9,0.0,0.0,0.3,0.1,36398.0,0.1242,0.7923
+/projects,0,Redirect-Heavy Legacy URLs,7,6,0.0,1.0,0.42857142857142855,0.0,326.42857142857144,-2.0987,-1.2431
+/projects/grok,0,Redirect-Heavy Legacy URLs,7,5,0.0,1.0,0.7142857142857143,0.0,338.7142857142857,-2.5225,-0.709
+/projects/keynav,0,Redirect-Heavy Legacy URLs,8,8,0.0,1.0,0.375,0.0,335.0,-1.8056,-1.4185
+/projects/fex,0,Redirect-Heavy Legacy URLs,7,7,0.0,1.0,0.2857142857142857,0.0,331.57142857142856,-1.8466,-1.5163
+/projects/pam_captcha,0,Redirect-Heavy Legacy URLs,5,4,0.0,1.0,0.6,0.0,338.2,-2.6721,-0.7949
+/projects/pmbackup,0,Redirect-Heavy Legacy URLs,5,5,0.0,1.0,0.2,0.0,335.2,-2.0951,-1.5221
+/projects/xboxproxy,0,Redirect-Heavy Legacy URLs,7,6,0.0,1.0,0.2857142857142857,0.0,288.85714285714283,-1.9487,-1.5173
+/scripts,0,Redirect-Heavy Legacy URLs,6,6,0.0,1.0,0.3333333333333333,0.0,324.6666666666667,-2.0659,-1.3785
+/presentations/hackday06,0,Redirect-Heavy Legacy URLs,5,5,0.0,1.0,0.4,0.0,339.6,-2.3242,-1.1809
+/presentations/hackday08,0,Redirect-Heavy Legacy URLs,5,5,0.0,1.0,0.4,0.0,341.2,-2.3236,-1.1796
+/presentations/vim,0,Redirect-Heavy Legacy URLs,5,5,0.0,1.0,0.2,0.0,335.2,-2.0951,-1.5221
+/projects/keynav/,3,High-Value Organic Articles,30,22,0.0,0.0,0.1,0.2,16365.633333333333,1.5692,-0.1218
+/scripts/,2,Heavy Download / Media Pages (2),9,6,0.0,0.0,0.7777777777777778,0.0,21892.666666666668,-0.9564,1.5025
+/projects/pmbackup/,1,Heavy Download / Media Pages,6,6,0.0,0.0,0.3333333333333333,0.0,15945.0,-0.686,0.7382
+/articles/,1,Heavy Download / Media Pages,5,5,0.0,0.0,0.4,0.0,9981.0,-1.0064,0.7968
+/presentations/vim/,1,Heavy Download / Media Pages,14,12,0.0,0.14285714285714285,0.42857142857142855,0.07142857142857142,17633.14285714286,0.0508,0.5063
+/presentations/logstash-scale11x/,3,High-Value Organic Articles,28,23,0.0,0.17857142857142858,0.07142857142857142,0.21428571428571427,44553.46428571428,1.5764,-0.0761
+/files/xdotool/docs/html/xdo_8h.html,1,Heavy Download / Media Pages,15,14,0.0,0.0,0.0,0.0,136057.6,0.9184,0.3828
+/misc/sample.log,1,Heavy Download / Media Pages,24,19,0.0,0.0,0.041666666666666664,0.0,54306753.0,2.034,1.9072
+/blog/geekery/mounting-partitions-within-a-disk-image-in-linux.html,1,Heavy Download / Media Pages,19,15,0.0,0.0,0.05263157894736842,0.0,9699.0,0.7073,-0.3061
+/blog/tags/Xlib,2,Heavy Download / Media Pages (2),6,3,0.0,0.0,1.0,0.0,25745.0,-1.7553,2.1452
+/files/rubygems615/java-ssl-debug-last-request.txt,4,High-Value Organic Articles (2),7,7,0.0,0.14285714285714285,0.14285714285714285,0.5714285714285714,57186.0,0.7782,0.9742
+/blog/tags/rants,1,Heavy Download / Media Pages,9,6,0.0,0.0,0.3333333333333333,0.1111111111111111,39692.0,-0.166,0.9963
+/presentations/logstash-preso-1.0/,1,Heavy Download / Media Pages,5,5,0.0,0.2,0.4,0.2,45183.2,-0.6354,1.1425
+/files/blogposts/20101209/fullheight.html,1,Heavy Download / Media Pages,7,6,0.0,0.14285714285714285,0.14285714285714285,0.14285714285714285,2143.714285714286,-0.4979,-0.1988
+/blog/geekery/screen-solaris-terminfo.html,2,Heavy Download / Media Pages (2),5,4,0.0,0.0,0.6,0.2,9239.0,-0.9928,1.3122
+/files/xdotool/docs/html/,1,Heavy Download / Media Pages,11,11,0.0,0.09090909090909091,0.18181818181818182,0.18181818181818182,3518.181818181818,0.2134,-0.1425
+/files/,1,Heavy Download / Media Pages,6,6,0.0,0.0,0.5,0.0,13279.0,-0.9004,0.97
+/files/logstash/logstash-1.1.0-monolithic.jar,1,Heavy Download / Media Pages,17,8,0.0,0.5882352941176471,0.0,0.0,16851057.17647059,0.7066,1.1775
+/blog/tags/x11,2,Heavy Download / Media Pages (2),8,5,0.0,0.0,0.875,0.0,31640.375,-1.1829,1.8294
+/blog/tags/xlib,2,Heavy Download / Media Pages (2),8,4,0.0,0.0,0.75,0.0,24156.0,-1.1881,1.5947
+/blog/geekery/jquery-interface-puffer.html,1,Heavy Download / Media Pages,6,6,0.0,0.0,0.16666666666666666,0.0,6532.666666666667,-0.6017,0.2152
+/blog/tags/c,2,Heavy Download / Media Pages (2),6,2,0.0,0.0,1.0,0.0,28169.0,-1.9286,2.2475
+/files/fastest_sites/fastest_sites-20110317.py,1,Heavy Download / Media Pages,5,5,0.0,0.0,0.0,0.0,4041.6,-0.6543,-0.1233
+/blog/articles/dynamic-dns-with-dhcp/main.html,1,Heavy Download / Media Pages,6,6,0.0,0.0,0.0,0.0,18848.0,-0.2813,0.2208
+/projects/keynav/keynav.html,1,Heavy Download / Media Pages,6,5,0.0,0.16666666666666666,0.16666666666666666,0.0,159.16666666666666,-1.3003,-0.9245
+/files/dynamic-dns-with-dhcp/dhcpd.conf,1,Heavy Download / Media Pages,9,8,0.0,0.2222222222222222,0.2222222222222222,0.1111111111111111,1764.7777777777778,-0.4554,-0.3386
+/presentations/logstash-monitorama-2013/,4,High-Value Organic Articles (2),7,7,0.0,0.0,0.0,0.42857142857142855,34838.0,0.7485,0.644
+/kibana/,1,Heavy Download / Media Pages,17,16,0.0,0.0,0.058823529411764705,0.0,4483.0,0.5854,-0.4998
+/blog/rants/forbes-dot-com-sucks.html,1,Heavy Download / Media Pages,17,8,0.0,0.0,0.058823529411764705,0.0,9482.0,0.2689,-0.1245
+/blog/projects/xdotool/,1,Heavy Download / Media Pages,8,6,0.0,0.0,0.125,0.0,12292.0,-0.3334,0.2654
+/files/fastest_sites/,1,Heavy Download / Media Pages,5,4,0.0,0.0,0.2,0.0,1436.0,-1.1268,-0.0164
+/blog/geekery/show-headers-in-get-request.html,1,Heavy Download / Media Pages,6,6,0.0,0.0,0.3333333333333333,0.0,10538.0,-0.7361,0.626
+/resume.xsl,1,Heavy Download / Media Pages,6,6,0.0,0.0,0.0,0.0,4662.0,-0.4502,-0.1575
+/blog/tags/jquery mobile,4,High-Value Organic Articles (2),16,14,0.0,0.0,0.0625,0.875,9571.0,2.1804,0.4106
+/blog/tags/site,1,Heavy Download / Media Pages,5,4,0.0,0.0,0.4,0.0,25299.4,-1.0107,1.0981
+/blog/geekery/python-packages-as-rpm.html,4,High-Value Organic Articles (2),5,5,0.0,0.0,0.2,0.6,11338.0,0.3508,0.9416
+/blog/geekery/debugging-java-performance.html,4,High-Value Organic Articles (2),22,21,0.0,0.0,0.09090909090909091,0.36363636363636365,15796.0,1.6793,0.0476
+/blog/geekery/pull-album-covers-from-amazon.html,1,Heavy Download / Media Pages,5,3,0.0,0.0,0.4,0.2,9356.0,-0.9034,1.0385
+/blog/geekery/bypassing-captive-portals.html,4,High-Value Organic Articles (2),8,7,0.0,0.0,0.5,0.5,10613.0,0.2276,1.1958
+/wordpress/wp-admin/,5,Error-Prone / Broken URLs,5,5,1.0,0.0,0.0,0.0,299.0,-1.3913,-2.7707
+/blog/wp-admin/,5,Error-Prone / Broken URLs,6,6,1.0,0.0,0.0,0.0,7861.0,-0.8095,-1.9591
+/wp-admin/,5,Error-Prone / Broken URLs,6,6,1.0,0.0,0.0,0.0,289.0,-1.2086,-2.8528
+/presentations/,1,Heavy Download / Media Pages,6,4,0.0,0.0,0.0,0.0,6217.0,-0.6307,0.0116
+/wp/wp-admin/,5,Error-Prone / Broken URLs,6,6,1.0,0.0,0.0,0.0,292.0,-1.2073,-2.85
+/blog/tags/deb,4,High-Value Organic Articles (2),12,11,0.0,0.0,0.08333333333333333,0.75,11275.0,1.6484,0.5114
+/blog/tags/python,2,Heavy Download / Media Pages (2),5,3,0.0,0.0,0.8,0.0,29546.8,-1.5962,1.8759
+/blog/geekery/puppet-nodeless-configuration,4,High-Value Organic Articles (2),8,8,0.0,0.0,0.25,0.375,10301.0,0.3563,0.6404
+/presentations/mpi/,1,Heavy Download / Media Pages,6,5,0.0,0.16666666666666666,0.3333333333333333,0.0,5563.333333333333,-1.0636,0.3177
